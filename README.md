@@ -164,7 +164,7 @@
 
 ---
 
-![Visitor Count](https://profile-counter.glitch.me/akashlathiya16/count.svg)
+![Profile Views](https://komarev.com/ghpvc/?username=akashlathiya16&color=36BCF7&style=flat-square&label=Profile+Views&base=379)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100">
 
